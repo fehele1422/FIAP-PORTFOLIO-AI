@@ -1,79 +1,82 @@
-# FIAP - Faculdade de Informática e Administração Paulista
+# ESP32 simulado (Wokwi) — telemetria e detecção de anomalias
 
-<p align="center">
-<a href= "https://www.fiap.com.br/"><img src="assets/logo-fiap.png" alt="FIAP - Faculdade de Informática e Admnistração Paulista" border="0" width=40% height=40%></a>
-</p>
+Arquivos desta pasta:
 
-<br>
+| Arquivo | Para que serve |
+|---|---|
+| `sketch.ino` | Código do ESP32: lê 4 sensores, detecta anomalias com `if` e imprime CSV no Monitor Serial |
+| `diagram.json` | Circuito do Wokwi (ESP32 + 4 potenciômetros + LED + resistor + buzzer) |
+| `evidencias/` | Prints e saída do Monitor Serial (ver "O que o grupo precisa anexar") |
 
-# 🎓 Graduação ON em Inteligência Artificial
-## 📚 Repositório Oficial de Projetos e Trabalhos Acadêmicos
+**Link do projeto no Wokwi:** `https://wokwi.com/projects/481057872499118081`
 
----
+## Como executar no Wokwi
 
-## 👩🏻‍💻 Sobre este Repositório
+1. Acesse <https://wokwi.com> → *New Project* → **ESP32**.
+2. Substitua o conteúdo de `sketch.ino` pelo arquivo desta pasta.
+3. Abra a aba `diagram.json` e substitua pelo conteúdo do arquivo desta pasta.
+4. Clique em ▶ *Start simulation* e abra o **Monitor Serial**.
+5. Gire os potenciômetros para gerar leituras normais e anormais (por exemplo, temperatura acima de 105 °C).
+6. Clique em *Save* e copie o link para o README principal.
 
-Este repositório tem como objetivo centralizar **todos os trabalhos, projetos, desafios, sprints, entregas e experimentos desenvolvidos durante a Graduação ON em Inteligência Artificial da FIAP**.
+> O `diagram.json` foi escrito à mão seguindo o formato do Wokwi. Se alguma ligação aparecer solta ao abrir, basta
+> religar o fio no editor visual — a tabela abaixo é a referência.
 
-Aqui está documentada minha evolução técnica, analítica e estratégica ao longo do curso, contemplando:
+## Ligações
 
-- Projetos acadêmicos (PBLs, Global Solutions, Challenges)
-- Implementações práticas de IA e Machine Learning
-- Modelagem de dados e engenharia de dados
-- Experimentos com Deep Learning
-- Aplicações com IA Generativa
-- Integrações com IoT e sensores
-- Documentações técnicas completas
-- Arquiteturas de solução
-- Estudos dirigidos e explorações técnicas
-- ...
+| Componente | Pino do ESP32 | Variável medida |
+|---|---|---|
+| Potenciômetro 1 (SIG) | GPIO34 | temperatura do motor (60–130 °C) |
+| Potenciômetro 2 (SIG) | GPIO35 | rotação (600–4000 rpm) |
+| Potenciômetro 3 (SIG) | GPIO32 | velocidade (0–120 km/h) |
+| Potenciômetro 4 (SIG) | GPIO33 | nível de combustível (0–100 %) |
+| LED vermelho (via resistor 220 Ω) | GPIO26 | acende quando há anomalia |
+| Buzzer | GPIO27 | bipa quando há anomalia |
 
-Este repositório funciona como um **portfólio técnico estruturado**, evidenciando domínio progressivo das competências exigidas na formação.
+Todos os potenciômetros usam 3V3 e GND; o LED e o buzzer retornam ao GND.
 
----
+## Limites de anomalia (iguais aos de `src/config.py`)
 
-## 🎯 Objetivo
+| Perfil (`PERFIL`) | RPM máx. | Temp. máx. | Velocidade máx. | Combustível mín. |
+|---|---|---|---|---|
+| 0 — leve urbana | 3000 | 105 °C | 80 km/h | 10 % |
+| 1 — média mista | 2300 | 105 °C | 90 km/h | 10 % |
+| 2 — pesada rodoviária | 1900 | 105 °C | 90 km/h | 10 % |
 
-Organizar e versionar todo o fluxo de desenvolvimento acadêmico, garantindo:
+Alertas emitidos: `TEMP_ALTA`, `RPM_ALTO`, `VEL_ALTA`, `COMB_BAIXO` (combinados com `|`) ou `OK`.
 
-- 📌 Organização e rastreabilidade das entregas
-- 📌 Evolução contínua do conhecimento
-- 📌 Documentação clara e técnica
-- 📌 Reprodutibilidade dos experimentos
-- 📌 Portfólio profissional estruturado
+## Formato da saída (Monitor Serial)
 
----
-
-## 🧠 Estrutura Macro do Repositório
-
-```bash
-📂 FIAP-PORTFOLIO-AI
-│
-├── 📂 1TIAO
-│   ├── 📂 ENTERPRISE-CHALLENGE
-│   ├── 📂 FASE1
-│   │   ├── 📂 CAP-X-NOME-DA-ATIVIDADE-APRESENTADA-NO-PORTAL
-│   ├── 📂 FASE2
-│   ├── 📂 FASE3
-│   ├── 📂 ...
-│   ├── 📂 GLOBAL-SOLUTION-1    
-│   └── 📂 GLOBAL-SOLUTION-2
-│
-├── 📂 2TIAO
-│   ├── 📂 ENTERPRISE-CHALLENGE
-│   ├── 📂 FASE1
-│   │   ├── 📂 CAP-X-NOME-DA-ATIVIDADE-APRESENTADA-NO-PORTAL
-│   ├── 📂 FASE2
-│   ├── 📂 FASE3
-│   ├── 📂 ...
-│   ├── 📂 GLOBAL-SOLUTION-1    
-│   └── 📂 GLOBAL-SOLUTION-2
-│
-└── README.md
+```
+# Sem Parar - telemetria simulada (Sprint 2)
+veiculo_id,tempo_ms,velocidade_kmh,rpm,temp_motor_c,nivel_combustivel_pct,alerta
+VEI-021,2000,72.4,1650,91.2,58.0,OK
+VEI-021,4000,75.0,2120,108.5,57.9,TEMP_ALTA|RPM_ALTO
+# ALERTA em VEI-021: TEMP_ALTA|RPM_ALTO
 ```
 
----
+(Exemplo ilustrativo do formato — os valores reais dependem da posição dos potenciômetros.)
 
-## 📋 Licença
+## Do Monitor Serial ao pipeline
 
-<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/fiap-tutoria/FIAP-PORTFOLIO-AI">TEMPLATE - FIAP PORTFÓLIO AI</a> por <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://fiap.com.br">FIAP</a> está licenciado sobre <a href="http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">Attribution 4.0 International</a>.</p>
+O CSV usado no diagnóstico (`data/raw/telemetria_esp32.csv`) tem 60 leituras por veículo por mês e foi **gerado por
+`src/generate_data.py`**, que reproduz exatamente o formato e as regras de alerta deste sketch (o simulador Wokwi
+não gera meses de histórico). Para incluir uma captura real do Wokwi:
+
+1. Copie a saída do Monitor Serial para `esp32/evidencias/serial_monitor.txt`.
+2. Converta para o formato do pipeline (acrescenta `data_hora` a partir de uma data-base):
+
+```python
+# a partir da raiz do repositório
+import sys; sys.path.insert(0, "src")
+from telemetry import converter_serial_wokwi
+converter_serial_wokwi("esp32/evidencias/serial_monitor.txt", "2026-11-18 08:00:00",
+                       "data/raw/telemetria_wokwi_captura.csv")
+```
+
+## O que o grupo precisa anexar em `evidencias/`
+
+- [ ] Print do circuito montado no Wokwi (imagem do circuito)
+- [ ] Print do Monitor Serial com leituras `OK`
+- [ ] Print do Monitor Serial com pelo menos um alerta e do LED aceso
+- [ ] Texto copiado do Monitor Serial (`serial_monitor.txt`)

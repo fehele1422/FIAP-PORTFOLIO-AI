@@ -1,0 +1,376 @@
+# fonte: oficina_parceira_simulada (dados FICTÍCIOS)
+# formato: campos separados por | ; datas dd/mm/aaaa ; valores com vírgula decimal
+placa|data|tipo|descricao|valor
+TTS7V45|01/05/2026|Manutenção|Revisão preventiva|153,60
+IFO6E83|01/05/2026|MANUTENCAO|Pneus|852,87
+LRR5239|01/05/2026|Manutenção|Revisão preventiva|794,33
+ AGV0X29 |01/05/2026|Manutenção|Suspensão|427,85
+csf-1847|02/05/2026|Manutenção|Pastilhas de freio|R$ 327,24
+CTO-6712|02/05/2026|Manutenção|Sistema elétrico|284,88
+CTO6712|03/05/2026|Manutencao|Revisão preventiva|1.304,36
+ZRK-4657|03/05/2026|Manutencao|Embreagem|7.535,24
+ETS-4190|04/05/2026|Manutencao|Suspensão|R$ 50,22
+ETS-4190|05/05/2026|Manutenção|Embreagem|733,36
+ZFH-4676|05/05/2026|Manutencao|Suspensão|5.852,83
+IEI0U72|05/05/2026|manut.|Sistema elétrico|3.434,75
+QQQ0A00|06/05/2026|Manutencao|Pneus|106,16
+XTJ9X37|07/05/2026|Manutencao|Suspensão|120,10
+GHR6Y08|08/05/2026|MANUTENCAO|Troca de óleo e filtros|R$ 4.811,03
+LXR7J46|10/05/2026|manut.|Pastilhas de freio|193,08
+zrk-4657|10/05/2026|manut.|Sistema elétrico|4.943,48
+ZRK-4657|10/05/2026|MANUTENCAO|Alinhamento e balanceamento|R$ 211,89
+BMU1R47|11/05/2026|MANUTENCAO|Troca de óleo e filtros|R$ 1.216,48
+URM7346|12/05/2026|Manutenção|Pneus|R$ 455,56
+OLN5G11|12/05/2026|Manutenção|Pastilhas de freio|R$ 1.054,61
+TTS7V45|14/05/2026|Manutencao|Suspensão|199,01
+XTJ9X37|14/05/2026|manut.|Sistema elétrico|49,22
+LRR-5239|14/05/2026|manut.|Embreagem|139,77
+SMS-2451|14/05/2026|manut.|Troca de óleo e filtros|757,99
+CUR-4949|15/05/2026|MANUTENCAO|Suspensão|325,02
+ETS-4190|15/05/2026|Manutenção|Pastilhas de freio|31,69
+IEI0U72|15/05/2026|Manutencao|Pastilhas de freio|243,56
+sms2451|16/05/2026|Manutencao|Alinhamento e balanceamento|3.140,98
+XBW-8448|17/05/2026|Manutenção|Embreagem|20,54
+LRD-6013|17/05/2026|Manutencao|Alinhamento e balanceamento|2.950,60
+IDI9657|18/05/2026|MANUTENCAO|Embreagem|5.023,27
+QSC-3811|19/05/2026|manut.|Pastilhas de freio|225,91
+agv0x29|19/05/2026|Manutenção|Embreagem|3.798,62
+CTO-6712|20/05/2026|MANUTENCAO|Embreagem|217,64
+ifo6e83|21/05/2026|Manutenção|Suspensão|R$ 638,90
+ YDM6E38 |21/05/2026|Manutencao|Suspensão|1.085,37
+AGV0X29|22/05/2026|MANUTENCAO|Sistema elétrico|1.608,68
+QSC-3811|23/05/2026|MANUTENCAO|Pneus|1.331,00
+NJE9340|24/05/2026|manut.|Sistema elétrico|64,20
+ URM-7346 |24/05/2026|Manutencao|Embreagem|R$ 675,07
+msl-3392|24/05/2026|MANUTENCAO|Revisão preventiva|5.388,00
+TTS7V45|25/05/2026|manut.|Alinhamento e balanceamento|143,28
+XBW-8448|25/05/2026|manut.|Revisão preventiva|182,80
+KVO4C55|26/05/2026|MANUTENCAO|Revisão preventiva|279,56
+LRD-6013|26/05/2026|Manutencao|Alinhamento e balanceamento|R$ 484,73
+YDM6E38|26/05/2026|Manutenção|Revisão preventiva|R$ 154,95
+MBO-2388|28/05/2026|Manutencao|Sistema elétrico|240,98
+IFO6E83|28/05/2026|MANUTENCAO|Pastilhas de freio|R$ 313,53
+XTJ9X37|29/05/2026|Manutenção|Suspensão|178,18
+LUV3G68|29/05/2026|Manutencao|Embreagem|1.026,93
+COU3J43|29/05/2026|Manutencao|Troca de óleo e filtros|1.668,02
+qdv1u78|30/05/2026|Manutencao|Troca de óleo e filtros|1.945,57
+ URM-7346 |30/05/2026|Manutenção|Pneus|R$ 20,88
+nje-9340|31/05/2026|Manutencao|Embreagem|187,53
+XBW8448|31/05/2026|manut.|Troca de óleo e filtros|145,36
+LXR7J46|31/05/2026|Manutencao|Pneus|R$ 65,82
+XXX-1234|31/05/2026|MANUTENCAO|Pastilhas de freio|2.646,75
+GHR6Y08|31/05/2026|Manutencao|Suspensão|923,38
+xtj9x37|01/06/2026|manut.|Pastilhas de freio|R$ 256,35
+cto-6712|01/06/2026|MANUTENCAO|Pneus|R$ 338,54
+agv0x29|02/06/2026|Manutenção|Pneus|1.982,47
+nje9340|03/06/2026|Manutencao|Revisão preventiva|135,92
+agv0x29|03/06/2026|manut.|Alinhamento e balanceamento|934,40
+MSL3392|03/06/2026|Manutenção|Alinhamento e balanceamento|1.967,99
+zrk-4657|04/06/2026|Manutenção|Troca de óleo e filtros|12.109,45
+ TTS7V45 |05/06/2026|Manutencao|Alinhamento e balanceamento|R$ 167,37
+IEI0U72|05/06/2026|Manutenção|Embreagem|1.453,54
+TTS7V45|06/06/2026|Manutenção|Alinhamento e balanceamento|366,86
+XBW8448|06/06/2026|manut.|Embreagem|546,55
+ETS4190|07/06/2026|Manutencao|Pastilhas de freio|151,88
+LXR7J46|07/06/2026|MANUTENCAO|Pastilhas de freio|
+ZFH4676|07/06/2026|manut.|Troca de óleo e filtros|R$ 3.814,75
+ets4190|08/06/2026|manut.|Revisão preventiva|555,96
+bmu1r47|08/06/2026|manut.|Troca de óleo e filtros|R$ 197,05
+ifo6e83|30/02/2026|manut.|Sistema elétrico|1.549,35
+SMS-2451|08/06/2026|Manutenção|Alinhamento e balanceamento|R$ 1.605,89
+IDI9657|08/06/2026|manut.|Sistema elétrico|84,15
+XTJ9X37|09/06/2026|Manutenção|Troca de óleo e filtros|R$ 136,77
+OLN5G11|09/06/2026|manut.|Embreagem|510,90
+|10/06/2026|Manutencao|Troca de óleo e filtros|R$ 335,67
+LXR7J46|10/06/2026|Manutencao|Suspensão|5,23
+LRD-6013|10/06/2026|Manutenção|Troca de óleo e filtros|3.634,04
+iei0u72|10/06/2026|Manutencao|Troca de óleo e filtros|3.481,97
+ GHR6Y08 |10/06/2026|MANUTENCAO|Pastilhas de freio|4.842,19
+kvo4c55|11/06/2026|Manutenção|Pneus|15,39
+AGV0X29|12/06/2026|manut.|Pastilhas de freio|1.622,12
+sms-2451|12/06/2026|manut.|Troca de óleo e filtros|5.419,52
+luv3g68|13/06/2026|MANUTENCAO|Suspensão|R$ 846,41
+BMU1R47|15/06/2026|manut.|Revisão preventiva|1.232,05
+CUR-4949|16/06/2026|manut.|Troca de óleo e filtros|133,42
+ETS-4190|17/06/2026|Manutenção|Suspensão|276,39
+LRD6013|17/06/2026|manut.|Troca de óleo e filtros|2.839,40
+IDI9657|17/06/2026|MANUTENCAO|Troca de óleo e filtros|2.096,14
+QSC3811|18/06/2026|Manutenção|Pastilhas de freio|1.278,33
+cur-4949|19/06/2026|MANUTENCAO|Troca de óleo e filtros|17,39
+QDV1U78|19/06/2026|Manutencao|Alinhamento e balanceamento|1.543,67
+urm-7346|19/06/2026|manut.|Embreagem|R$ 987,03
+ LRR-5239 |21/06/2026|MANUTENCAO|Sistema elétrico|1.195,29
+msl-3392|21/06/2026|MANUTENCAO|Embreagem|814,33
+OLN5G11|22/06/2026|Manutencao|Revisão preventiva|R$ 649,22
+ZFH4676|22/06/2026|manut.|Pastilhas de freio|554,08
+cur4949|23/06/2026|Manutencao|Suspensão|106,39
+cou3j43|23/06/2026|manut.|Troca de óleo e filtros|1.269,33
+ydm6e38|23/06/2026|Manutencao|Pastilhas de freio|2.088,38
+ydm6e38|24/06/2026|manut.|Sistema elétrico|2.856,60
+CTO-6712|25/06/2026|MANUTENCAO|Revisão preventiva|766,71
+ZRK4657|25/06/2026|MANUTENCAO|Embreagem|2.769,06
+zrk-4657|25/06/2026|Manutenção|Pastilhas de freio|5.214,93
+ KVO4C55 |26/06/2026|Manutencao|Troca de óleo e filtros|R$ 197,94
+MBO2388|26/06/2026|Manutencao|Alinhamento e balanceamento|318,08
+TTS7V45|27/06/2026|manut.|Alinhamento e balanceamento|189,50
+luv3g68|27/06/2026|MANUTENCAO|Sistema elétrico|R$ 30,25
+BMU1R47|29/06/2026|Manutenção|Sistema elétrico|171,57
+OLN5G11|29/06/2026|manut.|Pastilhas de freio|116,03
+NJE-9340|30/06/2026|Manutenção|Revisão preventiva|233,51
+IFO6E83|30/06/2026|manut.|Troca de óleo e filtros|1.237,78
+IDI9657|30/06/2026|MANUTENCAO|Embreagem|2.456,20
+msl-3392|30/06/2026|Manutencao|Suspensão|143,52
+idi9657|01/07/2026|Manutencao|Troca de óleo e filtros|2.739,17
+idi9657|01/07/2026|Manutencao|Troca de óleo e filtros|2.739,17
+MSL-3392|01/07/2026|Manutenção|Revisão preventiva|4.375,96
+ETS4190|02/07/2026|MANUTENCAO|Pneus|631,87
+MBO-2388|02/07/2026|Manutencao|Pneus|334,84
+QDV1U78|02/07/2026|Manutenção|Pneus|R$ 1.240,11
+YDM6E38|02/07/2026|manut.|Revisão preventiva|993,12
+YDM6E38|02/07/2026|manut.|Revisão preventiva|993,12
+ifo6e83|03/07/2026|Manutenção|Embreagem|826,32
+LUV3G68|03/07/2026|MANUTENCAO|Pneus|204,14
+BMU1R47|05/07/2026|Manutenção|Revisão preventiva|1.193,97
+URM-7346|05/07/2026|Manutenção|Suspensão|279,51
+lrd6013|06/07/2026|MANUTENCAO|Alinhamento e balanceamento|181,65
+YDM6E38|06/07/2026|Manutenção|Sistema elétrico|R$ 814,18
+CUR4949|07/07/2026|Manutencao|Suspensão|313,07
+CUR4949|07/07/2026|Manutencao|Suspensão|313,07
+NJE9340|07/07/2026|manut.|Pneus|61,18
+ETS-4190|07/07/2026|MANUTENCAO|Suspensão|R$ 0,50
+MSL-3392|07/07/2026|MANUTENCAO|Alinhamento e balanceamento|102,00
+COU3J43|08/07/2026|Manutencao|Pneus|275,53
+ZFH4676|09/07/2026|Manutencao|Suspensão|1.069,90
+ QSC-3811 |11/07/2026|Manutenção|Sistema elétrico|1.526,81
+CSF-1847|12/07/2026|manut.|Pneus|R$ 154,72
+KVO4C55|12/07/2026|MANUTENCAO|Suspensão|185,27
+IFO6E83|12/07/2026|Manutencao|Revisão preventiva|140,53
+LRD6013|12/07/2026|Manutencao|Embreagem|872,94
+SMS2451|12/07/2026|manut.|Troca de óleo e filtros|4.241,10
+ CUR-4949 |14/07/2026|manut.|Sistema elétrico|31,38
+KVO4C55|14/07/2026|Manutenção|Suspensão|R$ 81,41
+xbw8448|14/07/2026|Manutencao|Pneus|406,65
+QDV1U78|14/07/2026|manut.|Embreagem|636,08
+cou3j43|14/07/2026|MANUTENCAO|Sistema elétrico|968,78
+ GHR6Y08 |14/07/2026|Manutenção|Troca de óleo e filtros|4.270,59
+ CTO-6712 |15/07/2026|manut.|Troca de óleo e filtros|R$ 941,14
+COU3J43|16/07/2026|MANUTENCAO|Embreagem|104,60
+idi9657|16/07/2026|manut.|Alinhamento e balanceamento|584,24
+URM-7346|17/07/2026|MANUTENCAO|Revisão preventiva|641,16
+ZFH4676|17/07/2026|Manutenção|Pneus|3.837,29
+ETS-4190|18/07/2026|MANUTENCAO|Pneus|127,58
+ZRK4657|18/07/2026|Manutencao|Alinhamento e balanceamento|R$ 1.016,16
+agv0x29|19/07/2026|Manutencao|Troca de óleo e filtros|3.958,03
+MSL-3392|19/07/2026|MANUTENCAO|Troca de óleo e filtros|129,86
+XTJ9X37|20/07/2026|Manutencao|Pastilhas de freio|443,97
+QDV1U78|21/07/2026|Manutenção|Alinhamento e balanceamento|345,21
+cto-6712|21/07/2026|Manutencao|Embreagem|815,92
+lrd6013|21/07/2026|Manutencao|Troca de óleo e filtros|3.502,59
+LXR7J46|22/07/2026|Manutenção|Pneus|-75,39
+lxr7j46|24/07/2026|manut.|Sistema elétrico|321,54
+luv3g68|24/07/2026|MANUTENCAO|Revisão preventiva|R$ 698,53
+lrr-5239|24/07/2026|Manutencao|Troca de óleo e filtros|65,68
+TTS7V45|25/07/2026|Manutenção|Troca de óleo e filtros|410,35
+LRR5239|25/07/2026|Manutencao|Pastilhas de freio|R$ 389,34
+TTS7V45|27/07/2026|Manutencao|Suspensão|R$ 241,24
+IEI0U72|27/07/2026|MANUTENCAO|Revisão preventiva|5.374,26
+SMS2451|27/07/2026|MANUTENCAO|Pastilhas de freio|1.224,90
+YDM6E38|27/07/2026|manut.|Sistema elétrico|R$ 6.044,81
+CSF1847|28/07/2026|Manutenção|Pastilhas de freio|R$ 158,46
+NJE-9340|28/07/2026|Manutencao|Pastilhas de freio|232,42
+ifo6e83|29/07/2026|Manutenção|Suspensão|823,70
+LUV3G68|29/07/2026|Manutenção|Suspensão|793,10
+zrk4657|29/07/2026|manut.|Sistema elétrico|2.534,64
+SMS-2451|29/07/2026|MANUTENCAO|Embreagem|4.219,95
+csf-1847|30/07/2026|Manutenção|Sistema elétrico|R$ 39,31
+kvo4c55|30/07/2026|Manutencao|Pastilhas de freio|67,62
+OLN5G11|30/07/2026|Manutenção|Alinhamento e balanceamento|867,78
+lrr-5239|30/07/2026|Manutenção|Embreagem|611,97
+ZRK-4657|31/07/2026|manut.|Sistema elétrico|4.139,04
+SMS2451|01/08/2026|Manutencao|Troca de óleo e filtros|1.293,84
+ YDM6E38 |01/08/2026|Manutenção|Alinhamento e balanceamento|2.684,25
+XBW-8448|02/08/2026|MANUTENCAO|Sistema elétrico|R$ 255,86
+LRD6013|02/08/2026|Manutencao|Revisão preventiva|774,67
+zrk4657|02/08/2026|Manutencao|Sistema elétrico|4.992,23
+iei0u72|02/08/2026|Manutenção|Pastilhas de freio|352,61
+ghr6y08|02/08/2026|manut.|Embreagem|3.218,87
+xtj9x37|03/08/2026|Manutencao|Revisão preventiva|R$ 22,16
+qsc-3811|03/08/2026|manut.|Troca de óleo e filtros|126,14
+COU3J43|03/08/2026|manut.|Troca de óleo e filtros|R$ 430,20
+KVO4C55|04/08/2026|Manutencao|Pastilhas de freio|R$ 32,31
+LRR5239|04/08/2026|MANUTENCAO|Revisão preventiva|867,00
+zfh4676|04/08/2026|Manutenção|Pneus|5.875,25
+AGV0X29|05/08/2026|manut.|Sistema elétrico|1.565,26
+ AGV0X29 |05/08/2026|manut.|Revisão preventiva|3.431,57
+lrd-6013|06/08/2026|Manutencao|Pastilhas de freio|R$ 1.388,09
+cur-4949|08/08/2026|Manutencao|Alinhamento e balanceamento|R$ 96,04
+mbo2388|08/08/2026|MANUTENCAO|Alinhamento e balanceamento|R$ 147,18
+lrr5239|08/08/2026|Manutencao|Revisão preventiva|64,82
+COU3J43|08/08/2026|Manutenção|Revisão preventiva|R$ 601,93
+XTJ9X37|09/08/2026|Manutencao|Pneus|357,65
+BMU1R47|09/08/2026|Manutenção|Troca de óleo e filtros|1.796,32
+SMS-2451|09/08/2026|manut.|Pneus|2.434,99
+idi9657|09/08/2026|manut.|Troca de óleo e filtros|1.403,62
+OLN5G11|10/08/2026|manut.|Suspensão|R$ 570,51
+KVO4C55|11/08/2026|Manutencao|Pneus|211,89
+LUV3G68|12/08/2026|manut.|Pneus|95,41
+lrd-6013|12/08/2026|Manutenção|Embreagem|R$ 950,93
+qsc-3811|13/08/2026|manut.|Revisão preventiva|704,46
+QSC3811|13/08/2026|MANUTENCAO|Suspensão|R$ 357,10
+MBO2388|14/08/2026|manut.|Alinhamento e balanceamento|89,03
+ CTO-6712 |14/08/2026|MANUTENCAO|Pastilhas de freio|2.073,19
+ghr6y08|14/08/2026|Manutenção|Embreagem|R$ 290,99
+TTS7V45|15/08/2026|manut.|Revisão preventiva|89,34
+ETS-4190|15/08/2026|Manutenção|Revisão preventiva|662,07
+ LXR7J46 |15/08/2026|MANUTENCAO|Pneus|272,22
+idi9657|15/08/2026|manut.|Suspensão|2.871,52
+tts7v45|16/08/2026|Manutencao|Sistema elétrico|754,56
+msl-3392|16/08/2026|MANUTENCAO|Revisão preventiva|R$ -1.307,53
+NJE-9340|17/08/2026|MANUTENCAO|Pneus|R$ 231,74
+iei0u72|17/08/2026|MANUTENCAO|Pneus|3.717,47
+ifo6e83|18/08/2026|manut.|Sistema elétrico|422,38
+QDV1U78|19/08/2026|Manutenção|Pneus|2.240,58
+luv3g68|21/08/2026|manut.|Troca de óleo e filtros|19,01
+LRR5239|21/08/2026|Manutencao|Pneus|314,85
+ZRK-4657|21/08/2026|Manutenção|Sistema elétrico|2.056,14
+NJE9340|22/08/2026|Manutencao|Pastilhas de freio|103,28
+MSL3392|22/08/2026|manut.|Pastilhas de freio|6.159,02
+CSF1847|24/08/2026|manut.|Embreagem|348,30
+SMS-2451|24/08/2026|manut.|Revisão preventiva|185.000,00
+ZZZ-9999|25/08/2026|Manutencao|Suspensão|1.348,63
+luv3g68|26/08/2026|manut.|Sistema elétrico|1.233,03
+agv0x29|26/08/2026|Manutencao|Revisão preventiva|1.595,63
+iei0u72|27/08/2026|MANUTENCAO|Embreagem|R$ 1.754,22
+cur-4949|29/08/2026|Manutenção|Troca de óleo e filtros|414,83
+OLN5G11|29/08/2026|manut.|Alinhamento e balanceamento|380,07
+MSL-3392|30/08/2026|Manutenção|Alinhamento e balanceamento|1.044,04
+mbo2388|31/08/2026|Manutenção|Embreagem|R$ 105,18
+IFO6E83|31/08/2026|Manutenção|Alinhamento e balanceamento|2.035,54
+ URM-7346 |31/08/2026|MANUTENCAO|Embreagem|1.089,76
+GHR6Y08|31/08/2026|Manutenção|Revisão preventiva|717,87
+YDM6E38|01/09/2026|manut.|Sistema elétrico|R$ 385,21
+MBO2388|02/09/2026|manut.|Embreagem|519,40
+LUV3G68|02/09/2026|Manutenção|Revisão preventiva|R$ 1.504,22
+LUV3G68|02/09/2026|Manutenção|Revisão preventiva|R$ 1.504,22
+ LRR-5239 |03/09/2026|MANUTENCAO|Suspensão|137,24
+agv0x29|03/09/2026|Manutencao|Sistema elétrico|806,93
+MSL3392|03/09/2026|Manutencao|Pneus|783,74
+csf-1847|04/09/2026|Manutenção|Pastilhas de freio|246,98
+ LRR-5239 |04/09/2026|manut.|Embreagem|1.126,33
+LRD6013|04/09/2026|MANUTENCAO|Alinhamento e balanceamento|3.022,44
+MSL3392|04/09/2026|MANUTENCAO|Sistema elétrico|3.113,75
+nje-9340|05/09/2026|manut.|Troca de óleo e filtros|41,85
+GHR6Y08|05/09/2026|Manutencao|Pneus|R$ 4.512,66
+LXR7J46|06/09/2026|manut.|Pastilhas de freio|78,34
+XTJ9X37|06/09/2026|Manutencao|Suspensão|R$ 202,46
+ifo6e83|06/09/2026|Manutencao|Suspensão|333,73
+SMS2451|06/09/2026|Manutencao|Alinhamento e balanceamento|1.224,92
+TTS7V45|07/09/2026|Manutencao|Embreagem|540,14
+sms-2451|07/09/2026|Manutencao|Pneus|545,97
+mbo2388|08/09/2026|MANUTENCAO|Sistema elétrico|R$ 13,34
+idi-9657|08/09/2026|Manutencao|Troca de óleo e filtros|4.980,67
+zfh4676|09/09/2026|Manutencao|Sistema elétrico|818,68
+QSC-3811|10/09/2026|manut.|Sistema elétrico|R$ 746,71
+IEI0U72|10/09/2026|manut.|Pneus|2.352,39
+zfh4676|11/09/2026|Manutencao|Pastilhas de freio|753,57
+lrd6013|11/09/2026|Manutenção|Sistema elétrico|531,32
+CSF-1847|12/09/2026|Manutenção|Alinhamento e balanceamento|R$ 47,55
+XBW8448|12/09/2026|Manutencao|Pastilhas de freio|R$ 31,12
+ZRK-4657|12/09/2026|manut.|Pneus|11.206,36
+ETS-4190|13/09/2026|manut.|Pastilhas de freio|597,85
+ifo6e83|13/09/2026|manut.|Sistema elétrico|2.317,42
+cto6712|13/09/2026|manut.|Suspensão|R$ 221,18
+LRD-6013|13/09/2026|Manutenção|Pastilhas de freio|6,81
+ IFO6E83 |14/09/2026|MANUTENCAO|Pneus|1.425,47
+agv0x29|15/09/2026|Manutenção|Troca de óleo e filtros|2.054,66
+ XBW-8448 |16/09/2026|MANUTENCAO|Alinhamento e balanceamento|60,73
+zfh4676|31/04/2026|Manutenção|Sistema elétrico|4.846,04
+ AGV0X29 |16/09/2026|Manutencao|Pastilhas de freio|705,51
+iei0u72|17/09/2026|MANUTENCAO|Pneus|484,69
+ SMS-2451 |17/09/2026|manut.|Suspensão|1.854,23
+URM7346|18/09/2026|Manutenção|Troca de óleo e filtros|414,55
+TTS7V45|20/09/2026|Manutenção|Alinhamento e balanceamento|60,46
+cto-6712|22/09/2026|MANUTENCAO|Pneus|1.217,88
+kvo4c55|23/09/2026|Manutencao|Embreagem|R$ 98.500,00
+ETS-4190|23/09/2026|Manutencao|Pneus|24,98
+ KVO4C55 |24/09/2026|manut.|Suspensão|R$ 217,88
+CUR-4949|25/09/2026|manut.|Revisão preventiva|R$ 34,57
+lxr7j46|25/09/2026|manut.|Embreagem|338,88
+qsc-3811|26/09/2026|manut.|Pneus|R$ -258,78
+oln5g11|26/09/2026|manut.|Pastilhas de freio|R$ 453,40
+ OLN5G11 |26/09/2026|Manutenção|Pneus|R$ 661,49
+cur-4949|27/09/2026|MANUTENCAO|Sistema elétrico|R$ 280,27
+BMU1R47|27/09/2026|Manutencao|Pastilhas de freio|1.254,71
+IEI0U72|27/09/2026|MANUTENCAO|Troca de óleo e filtros|2.810,44
+xtj9x37|28/09/2026|Manutenção|Troca de óleo e filtros|194,51
+ydm6e38|28/09/2026|manut.|Suspensão|2.209,20
+TTS7V45|29/09/2026|MANUTENCAO|Troca de óleo e filtros|63,03
+CTO-6712|29/09/2026|manut.|Sistema elétrico|249,36
+cou3j43|29/09/2026|manut.|Pneus|2.720,34
+YDM6E38|29/09/2026|manut.|Sistema elétrico|3.228,90
+nje9340|30/09/2026|Manutencao|Alinhamento e balanceamento|196,78
+XBW-8448|30/09/2026|manut.|Troca de óleo e filtros|280,13
+ QDV1U78 |30/09/2026|Manutencao|Revisão preventiva|R$ 1.707,19
+ URM-7346 |30/09/2026|Manutenção|Revisão preventiva|621,83
+ ZRK-4657 |02/10/2026|Manutencao|Sistema elétrico|533,22
+LUV3G68|03/10/2026|MANUTENCAO|Embreagem|1.055,92
+COU3J43|04/10/2026|manut.|Pneus|R$ 449,17
+bmu1r47|05/10/2026|Manutenção|Pastilhas de freio|565,68
+AGV0X29|05/10/2026|manut.|Pneus|2.802,23
+ NJE-9340 |06/10/2026|Manutenção|Alinhamento e balanceamento|R$ 346,44
+qdv1u78|06/10/2026|manut.|Sistema elétrico|823,38
+IEI0U72|06/10/2026|Manutenção|Revisão preventiva|2.766,72
+ SMS-2451 |07/10/2026|Manutenção|Pastilhas de freio|R$ 890,20
+ets4190|10/10/2026|Manutenção|Alinhamento e balanceamento|542,90
+LRR-5239|10/10/2026|MANUTENCAO|Revisão preventiva|R$ 678,76
+CTO6712|10/10/2026|Manutencao|Alinhamento e balanceamento|127,21
+ZRK-4657|10/10/2026|Manutencao|Suspensão|R$ 3.251,43
+TTS7V45|11/10/2026|Manutenção|Pastilhas de freio|R$ 420,52
+lxr7j46|11/10/2026|Manutencao|Revisão preventiva|279,41
+ydm6e38|11/10/2026|manut.|Alinhamento e balanceamento|150,45
+IDI-9657|11/10/2026|MANUTENCAO|Revisão preventiva|R$ 4.106,37
+CUR-4949|14/10/2026|Manutencao|Sistema elétrico|405,04
+mbo-2388|14/10/2026|Manutenção|Embreagem|
+XTJ9X37|15/10/2026|Manutenção|Alinhamento e balanceamento|
+csf-1847|16/10/2026|Manutenção|Sistema elétrico|199,11
+QSC3811|16/10/2026|Manutenção|Revisão preventiva|1.368,72
+ZFH4676|16/10/2026|MANUTENCAO|Pneus|441,96
+TTS7V45|17/10/2026|Manutenção|Alinhamento e balanceamento|157,95
+XTJ9X37|17/10/2026|Manutenção|Pneus|166,32
+BMU1R47|17/10/2026|MANUTENCAO|Troca de óleo e filtros|R$ 510,87
+qdv1u78|17/10/2026|manut.|Troca de óleo e filtros|R$ 816,33
+lrr5239|17/10/2026|Manutencao|Pastilhas de freio|275,10
+ LRD-6013 |17/10/2026|Manutenção|Embreagem|R$ 3.090,21
+ LRD-6013 |17/10/2026|manut.|Troca de óleo e filtros|2.558,56
+IEI0U72|17/10/2026|Manutenção|Pneus|2.631,95
+ydm6e38|17/10/2026|Manutencao|Embreagem|5.200,47
+agv0x29|18/10/2026|MANUTENCAO|Revisão preventiva|2.967,17
+csf1847|19/10/2026|Manutencao|Alinhamento e balanceamento|356,44
+ SMS-2451 |19/10/2026|Manutencao|Alinhamento e balanceamento|3.986,95
+oln5g11|20/10/2026|MANUTENCAO|Revisão preventiva|R$ 859,52
+lrd-6013|20/10/2026|MANUTENCAO|Sistema elétrico|R$ 194,05
+sms-2451|20/10/2026|MANUTENCAO|Suspensão|1.249,91
+GHR6Y08|20/10/2026|MANUTENCAO|Troca de óleo e filtros|2.963,49
+ghr6y08|22/10/2026|MANUTENCAO|Suspensão|1.333,87
+csf1847|23/10/2026|manut.|Pneus|35,54
+KVO4C55|23/10/2026|MANUTENCAO|Troca de óleo e filtros|R$ 244,72
+KVO4C55|23/10/2026|Manutencao|Sistema elétrico|31,83
+IFO6E83|23/10/2026|MANUTENCAO|Sistema elétrico|1.834,89
+mbo-2388|24/10/2026|MANUTENCAO|Pneus|87,02
+ZFH4676|24/10/2026|MANUTENCAO|Sistema elétrico|5.470,79
+zrk-4657|24/10/2026|manut.|Revisão preventiva|5.693,43
+MSL3392|24/10/2026|Manutenção|Revisão preventiva|R$ 3.000,54
+XBW8448|25/10/2026|MANUTENCAO|Pneus|368,84
+AGV0X29|25/10/2026|MANUTENCAO|Troca de óleo e filtros|R$ 691,70
+idi9657|26/10/2026|manut.|Sistema elétrico|R$ 741,87
+msl-3392|26/10/2026|Manutenção|Pastilhas de freio|2.792,90
+|27/10/2026|MANUTENCAO|Alinhamento e balanceamento|R$ 216,03
+QDV1U78|27/10/2026|manut.|Pneus|R$ 5,95
+urm-7346|27/10/2026|Manutencao|Pneus|1.609,72
+XTJ9X37|28/10/2026|MANUTENCAO|Suspensão|59,02
+LRR5239|29/10/2026|Manutencao|Suspensão|182,13
+ IFO6E83 |30/10/2026|manut.|Pneus|1.318,66
+COU3J43|30/10/2026|Manutencao|Suspensão|1.165,70
+ets4190|31/10/2026|Manutenção|Suspensão|293,02
+CTO-6712|31/10/2026|Manutencao|Sistema elétrico|1.454,37
+IEI0U72|31/10/2026|MANUTENCAO|Sistema elétrico|472,82

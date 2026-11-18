@@ -1,0 +1,126 @@
+{
+ "inconsistencias_injetadas": {
+  "custos_combustivel.csv": {
+   "valor_negativo": 5,
+   "volume_incoerente_acima_do_tanque": 4,
+   "km_zero_consumo_implausivel": 3,
+   "preco_litro_atipico_sinalizado": 3,
+   "unidade_ml_convertida": 8,
+   "placa_vazia": 4,
+   "veiculo_inexistente": 5,
+   "valor_vazio": 4,
+   "data_invalida": 3,
+   "data_fora_do_periodo": 3,
+   "registro_duplicado": 6
+  },
+  "custos_manutencao.txt": {
+   "valor_negativo": 3,
+   "placa_vazia": 2,
+   "veiculo_inexistente": 3,
+   "data_invalida": 2,
+   "valor_incoerente_acima_do_maximo": 2,
+   "valor_vazio": 3,
+   "registro_duplicado": 4
+  },
+  "custos_pedagio_multas_impostos_outros.json": {
+   "valor_negativo": 3,
+   "valor_incoerente_acima_do_maximo": 2,
+   "valor_nulo": 3,
+   "veiculo_vazio": 3,
+   "veiculo_inexistente": 3,
+   "data_invalida": 2,
+   "categoria_desconhecida_sinalizada": 3,
+   "registro_duplicado": 4
+  },
+  "telemetria_esp32.csv": {
+   "sensor_temperatura_invalido_-999": 10,
+   "rpm_vazio": 8,
+   "velocidade_incoerente_350": 5,
+   "veiculo_inexistente": 6,
+   "registro_duplicado": 12
+  }
+ },
+ "ineficiencias_injetadas": [
+  {
+   "veiculo_id": "VEI-003",
+   "porte": "leve",
+   "tipo": "conducao",
+   "fator_consumo": 1.224,
+   "fator_manutencao": 1.297,
+   "fator_pedagio": 0.981
+  },
+  {
+   "veiculo_id": "VEI-007",
+   "porte": "leve",
+   "tipo": "manutencao",
+   "fator_consumo": 1.122,
+   "fator_manutencao": 2.03,
+   "fator_pedagio": 0.917
+  },
+  {
+   "veiculo_id": "VEI-012",
+   "porte": "media",
+   "tipo": "conducao",
+   "fator_consumo": 1.307,
+   "fator_manutencao": 1.309,
+   "fator_pedagio": 0.986
+  },
+  {
+   "veiculo_id": "VEI-015",
+   "porte": "media",
+   "tipo": "rota",
+   "fator_consumo": 1.078,
+   "fator_manutencao": 0.961,
+   "fator_pedagio": 2.172
+  },
+  {
+   "veiculo_id": "VEI-020",
+   "porte": "media",
+   "tipo": "moderada",
+   "fator_consumo": 1.111,
+   "fator_manutencao": 1.105,
+   "fator_pedagio": 0.98
+  },
+  {
+   "veiculo_id": "VEI-021",
+   "porte": "pesada",
+   "tipo": "conducao",
+   "fator_consumo": 1.288,
+   "fator_manutencao": 1.125,
+   "fator_pedagio": 1.019
+  },
+  {
+   "veiculo_id": "VEI-024",
+   "porte": "pesada",
+   "tipo": "manutencao",
+   "fator_consumo": 1.143,
+   "fator_manutencao": 1.957,
+   "fator_pedagio": 1.004
+  },
+  {
+   "veiculo_id": "VEI-026",
+   "porte": "pesada",
+   "tipo": "rota",
+   "fator_consumo": 1.077,
+   "fator_manutencao": 0.995,
+   "fator_pedagio": 1.892
+  }
+ ],
+ "meses_sem_abastecimento": [
+  {
+   "veiculo_id": "VEI-004",
+   "mes": "2026-07"
+  },
+  {
+   "veiculo_id": "VEI-022",
+   "mes": "2026-09"
+  }
+ ],
+ "linhas_geradas": {
+  "frota": 30,
+  "combustivel": 1470,
+  "manutencao": 373,
+  "json_outros": 1025,
+  "telemetria": 10812
+ }
+}
