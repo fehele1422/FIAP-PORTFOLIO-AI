@@ -10,9 +10,9 @@
 | Integrante | RM | Perfil (LinkedIn ou GitHub) | Responsabilidade nesta Sprint |
 |---|---|---|---|
 | Fernanda Letícia da Silva | 576269 | [GitHub](https://github.com/fehele1422) · [LinkedIn](https://linkedin.com/in/fernanda-leticia-silva) | Desenvolvimento do projeto: ESP32/Wokwi, ingestão e qualidade, integração, benchmark e gap, diagnóstico por regras, modelo, README, GitHub, Trello e vídeo |
-| João Victor Veneno | 574509 | — | Integrante do grupo |
-| Deniel Reinaldo Barbosa | 574459 | — | Integrante do grupo |
-| Bernardo Akin Chiusoli Mendes | 576239 | — | Integrante do grupo |
+| João Victor Veneno | 574509 | — | Apoio na revisão dos dados e da qualidade (conferência dos resultados) |
+| Deniel Reinaldo Barbosa | 574459 | — | Apoio na análise do benchmark e do diagnóstico (conferência dos resultados) |
+| Bernardo Akin Chiusoli Mendes | 576239 | — | Apoio na documentação e na revisão do vídeo e do Kanban |
 
 ## 👩‍🏫 Professores
 
