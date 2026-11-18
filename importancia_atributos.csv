@@ -1,9 +1,0 @@
-atributo,importancia,descricao
-gap_manutencao_pct,0.7383,"gasto de manutenção por km vs. a mediana do grupo, em % (no mês)"
-gap_consumo_pct,0.0992,% a mais de combustível por km vs. a mediana do grupo (no mês)
-part_combustivel_pct,0.0851,participação do combustível no custo total do mês (%)
-temp_media,0.0773,temperatura média do motor no mês (°C)
-gap_pedagio_pct,0.0,"gasto de pedágio por km vs. a mediana do grupo, em % (no mês)"
-km_mes_rel_grupo,0.0,km rodados no mês vs. a mediana do grupo (%) — utilização
-pct_alertas_operacao,0.0,"% de leituras do mês com TEMP_ALTA, RPM_ALTO ou VEL_ALTA (telemetria)"
-rpm_rel_limite_pct,0.0,RPM médio do mês como % do limite de RPM do ESP32 do porte

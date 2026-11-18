@@ -1,6 +1,0 @@
-Evidencias da simulacao no Wokwi (projeto: https://wokwi.com/projects/481057872499118081)
-- circuito.png                      circuito montado (4 potenciometros, ESP32, LED, resistor, buzzer)
-- serial_ok.png                     Monitor Serial com leituras OK
-- serial_alerta_temperatura.png     alerta TEMP_ALTA com LED aceso
-- serial_alerta_combustivel.png     alerta COMB_BAIXO com LED aceso
-- serial_monitor.txt                trecho do texto do Monitor Serial
