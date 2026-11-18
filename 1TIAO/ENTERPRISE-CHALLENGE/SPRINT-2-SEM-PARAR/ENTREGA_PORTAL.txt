@@ -1,6 +1,6 @@
 CHALLENGE SEM PARAR - SPRINT 2 (Inteligencia e Diagnostico)
 
-Grupo: Fernanda Letícia da Silva (RM 576269), João Victor Veneno (RM 574509), Deniel Reinaldo Barbosa (RM 574459), Bernardo Akin Chiusoli Mendes (RM 576239)
+Grupo: COMPLETAR_NOME_DO_GRUPO
 Turma: COMPLETAR
 
 Repositorio GitHub (privado, compartilhado com fiap-tutoria):
