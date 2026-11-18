@@ -1,0 +1,31 @@
+veiculo_id,placa,modelo,porte,perfil_uso,combustivel,ano_fabricacao,capacidade_tanque_l
+VEI-001,CUR-4949,Utilitário leve,leve,urbana,gasolina/flex,2017,57
+VEI-002,CSF-1847,Van de entrega,leve,urbana,gasolina/flex,2022,57
+VEI-003,TTS7V45,Furgão compacto,leve,urbana,gasolina/flex,2021,53
+VEI-004,NJE-9340,Van de entrega,leve,urbana,gasolina/flex,2021,52
+VEI-005,KVO4C55,Van de entrega,leve,urbana,gasolina/flex,2019,60
+VEI-006,XBW-8448,Furgão compacto,leve,urbana,gasolina/flex,2016,65
+VEI-007,ETS-4190,Utilitário leve,leve,urbana,gasolina/flex,2018,65
+VEI-008,LXR7J46,Van de entrega,leve,urbana,gasolina/flex,2023,51
+VEI-009,MBO-2388,Furgão compacto,leve,urbana,gasolina/flex,2020,52
+VEI-010,XTJ9X37,Furgão compacto,leve,urbana,gasolina/flex,2020,50
+VEI-011,BMU1R47,VUC,media,mista,diesel,2016,169
+VEI-012,IFO6E83,VUC,media,mista,diesel,2018,197
+VEI-013,QSC-3811,VUC,media,mista,diesel,2016,164
+VEI-014,LUV3G68,VUC,media,mista,diesel,2022,184
+VEI-015,QDV1U78,Caminhão toco,media,mista,diesel,2020,198
+VEI-016,URM-7346,VUC,media,mista,diesel,2021,151
+VEI-017,OLN5G11,Caminhão toco,media,mista,diesel,2018,164
+VEI-018,LRR-5239,Caminhão toco,media,mista,diesel,2023,190
+VEI-019,CTO-6712,VUC,media,mista,diesel,2020,194
+VEI-020,COU3J43,Caminhão 3/4,media,mista,diesel,2017,180
+VEI-021,ZFH-4676,Cavalo mecânico 6x2,pesada,rodoviaria,diesel,2024,666
+VEI-022,AGV0X29,Cavalo mecânico 4x2,pesada,rodoviaria,diesel,2019,601
+VEI-023,LRD-6013,Cavalo mecânico 4x2,pesada,rodoviaria,diesel,2023,668
+VEI-024,ZRK-4657,Cavalo mecânico 4x2,pesada,rodoviaria,diesel,2020,681
+VEI-025,IEI0U72,Cavalo mecânico 6x2,pesada,rodoviaria,diesel,2019,621
+VEI-026,SMS-2451,Cavalo mecânico 4x2,pesada,rodoviaria,diesel,2018,573
+VEI-027,YDM6E38,Cavalo mecânico 6x2,pesada,rodoviaria,diesel,2017,514
+VEI-028,GHR6Y08,Cavalo mecânico 4x2,pesada,rodoviaria,diesel,2016,647
+VEI-029,IDI-9657,Cavalo mecânico 4x2,pesada,rodoviaria,diesel,2024,700
+VEI-030,MSL-3392,Cavalo mecânico 6x2,pesada,rodoviaria,diesel,2020,690

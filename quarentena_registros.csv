@@ -1,0 +1,118 @@
+registro_id,fonte_arquivo,linha_origem,placa_original,data_original,categoria_original,valor_reais,litros,km_rodados,motivo,detalhe,tratamento,veiculo_id
+COMB-00156,custos_combustivel.csv,156,XBW8448,17/05/2026,Combustível,,50.71,492.5,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-00168,custos_combustivel.csv,168,agv0x29,18/05/2026,Combustível,,404.45,1096.9,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-00231,custos_combustivel.csv,231,,29/05/2026,Combustível,160.24,23.99,222.1,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-00541,custos_combustivel.csv,541,,06/07/2026,Combustível,2718.25,442.22,1070.5,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-00733,custos_combustivel.csv,733,,31/07/2026,Combustível,2286.63,391.11,1050.2,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-00761,custos_combustivel.csv,761,QDV1U78,04/08/2026,Combustível,,110.77,567.7,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-01061,custos_combustivel.csv,1061,MBO2388,11/09/2026,Combustível,,42.92,377.7,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-01234,custos_combustivel.csv,1234,,03/10/2026,Combustível,283.59,46.27,386.8,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+MANU-00075,custos_manutencao.txt,75,LXR7J46,07/06/2026,MANUTENCAO,,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+MANU-00084,custos_manutencao.txt,84,,10/06/2026,Manutencao,335.67,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+MANU-00333,custos_manutencao.txt,333,mbo-2388,14/10/2026,Manutenção,,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+MANU-00334,custos_manutencao.txt,334,XTJ9X37,15/10/2026,Manutenção,,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+MANU-00367,custos_manutencao.txt,367,,27/10/2026,MANUTENCAO,216.03,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+JSON-00275,custos_pedagio_multas_impostos_outros.json,275,,2026-06-19,Multa,130.16,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+JSON-00426,custos_pedagio_multas_impostos_outros.json,426,luv3g68,2026-07-13,pedagio,,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+JSON-00462,custos_pedagio_multas_impostos_outros.json,462,LUV3G68,2026-07-20,pedagio,,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+JSON-00621,custos_pedagio_multas_impostos_outros.json,621,,2026-08-20,pedagio,18.4,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+JSON-00746,custos_pedagio_multas_impostos_outros.json,746,LRD-6013,2026-09-10,Rastreador,,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+JSON-00881,custos_pedagio_multas_impostos_outros.json,881,,2026-10-06,Pedagio,161.82,,,campo_obrigatorio_vazio,"placa, data, valor (e litros/km em combustível)",descartado (quarentena),
+COMB-00738,custos_combustivel.csv,738,XTJ9X37,31/02/2026,Combustível,144.89,22.77,221.3,data_invalida,data não existe no calendário,descartado (quarentena),
+COMB-01009,custos_combustivel.csv,1009, CUR-4949 ,29/02/2026,Combustível,274.98,42.72,383.8,data_invalida,data não existe no calendário,descartado (quarentena),
+COMB-01278,custos_combustivel.csv,1278,IEI0U72,31/06/2026,Combustível,3944.1,623.61,1579.8,data_invalida,data não existe no calendário,descartado (quarentena),
+MANU-00079,custos_manutencao.txt,79,ifo6e83,30/02/2026,manut.,1549.35,,,data_invalida,data não existe no calendário,descartado (quarentena),
+MANU-00287,custos_manutencao.txt,287,zfh4676,31/04/2026,Manutenção,4846.04,,,data_invalida,data não existe no calendário,descartado (quarentena),
+JSON-00196,custos_pedagio_multas_impostos_outros.json,196, COU3J43 ,2026-02-30,multas,293.47,,,data_invalida,data não existe no calendário,descartado (quarentena),
+JSON-00493,custos_pedagio_multas_impostos_outros.json,493, BMU1R47 ,2026-09-31,Pedágio,109.32,,,data_invalida,data não existe no calendário,descartado (quarentena),
+COMB-00943,custos_combustivel.csv,943,luv3g68,10/01/2027,Combustível,693.06,117.07,640.2,data_fora_periodo,fora de 2026-05-01..2026-10-31,descartado (quarentena),
+COMB-01294,custos_combustivel.csv,1294,KVO4C55,05/12/2026,Combustível,234.1,37.49,354.1,data_fora_periodo,fora de 2026-05-01..2026-10-31,descartado (quarentena),
+COMB-01354,custos_combustivel.csv,1354,YDM6E38,15/03/2025,Combustível,2174.07,343.77,838.7,data_fora_periodo,fora de 2026-05-01..2026-10-31,descartado (quarentena),
+COMB-00200,custos_combustivel.csv,200,ZZZ-9999,23/05/2026,Combustível,2431.68,396.97,1093.3,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+COMB-00493,custos_combustivel.csv,493,XXX-1234,01/07/2026,Combustível,268.31,40.95,389.0,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+COMB-00779,custos_combustivel.csv,779,QQQ0A00,06/08/2026,Combustível,2415.63,395.45,829.5,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+COMB-01210,custos_combustivel.csv,1210,ABC-0000,29/09/2026,Combustível,218.91,33.64,296.7,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+COMB-01463,custos_combustivel.csv,1463,zzz9z99,30/10/2026,Combustível,2065.6,326.57,854.8,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+MANU-00016,custos_manutencao.txt,16,QQQ0A00,06/05/2026,Manutencao,106.16,,,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+MANU-00061,custos_manutencao.txt,61,XXX-1234,31/05/2026,MANUTENCAO,2646.75,,,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+MANU-00240,custos_manutencao.txt,240,ZZZ-9999,25/08/2026,Manutencao,1348.63,,,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+JSON-00032,custos_pedagio_multas_impostos_outros.json,32,QQQ0A00,2026-05-06,multas,195.23,,,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+JSON-00200,custos_pedagio_multas_impostos_outros.json,200,ZZZ-9999,2026-06-06,PEDAGIO,1114.32,,,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+JSON-00890,custos_pedagio_multas_impostos_outros.json,890,XXX-1234,2026-10-06,pedagio,1142.75,,,veiculo_inexistente,placa não encontrada em frota_cadastro.csv,descartado (quarentena),
+COMB-00317,custos_combustivel.csv,317,AGV0X29,07/06/2026,Combustível,-2180.99,370.58,1000.6,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+COMB-00986,custos_combustivel.csv,986,NJE9340,02/09/2026,Combustível,-184.76,28.61,271.2,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+COMB-01100,custos_combustivel.csv,1100,mbo2388,17/09/2026,Combustível,-165.74,26.08,224.2,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+COMB-01139,custos_combustivel.csv,1139,ifo6e83,21/09/2026,Combustível,-410.87,64.65,281.3,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+COMB-01172,custos_combustivel.csv,1172,IDI9657,24/09/2026,Combustível,-2230.92,359.11,948.5,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+MANU-00169,custos_manutencao.txt,169,LXR7J46,22/07/2026,Manutenção,-75.39,,,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+MANU-00228,custos_manutencao.txt,228,msl-3392,16/08/2026,MANUTENCAO,-1307.53,,,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+MANU-00299,custos_manutencao.txt,299,qsc-3811,26/09/2026,manut.,-258.78,,,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+JSON-00211,custos_pedagio_multas_impostos_outros.json,211,NJE9340,2026-06-10,Impostos,-179.85,,,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+JSON-00653,custos_pedagio_multas_impostos_outros.json,653,TTS7V45,2026-08-27,pedagio,-16.02,,,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+JSON-00950,custos_pedagio_multas_impostos_outros.json,950,ZFH-4676,2026-10-13,pedagio,-865.91,,,valor_negativo_ou_zero,valor_reais <= 0,descartado (quarentena),
+COMB-00153,custos_combustivel.csv,153,cur-4949,17/05/2026,Combustível,228.77,34.92,322.3,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+COMB-00173,custos_combustivel.csv,173,iei0u72,19/05/2026,Combustível,2195.87,367.88,928.4,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+COMB-00280,custos_combustivel.csv,280,TTS7V45,03/06/2026,Combustível,246.57,38.91,304.2,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+COMB-00362,custos_combustivel.csv,362,mbo2388,13/06/2026,Combustível,231.42,37.08,309.6,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+COMB-01149,custos_combustivel.csv,1149,sms2451,22/09/2026,Combustível,2089.83,325.99,791.0,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+COMB-01427,custos_combustivel.csv,1427,KVO4C55,26/10/2026,Combustível,215.02,33.13,325.3,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+MANU-00124,custos_manutencao.txt,124,idi9657,01/07/2026,Manutencao,2739.17,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+MANU-00130,custos_manutencao.txt,130,YDM6E38,02/07/2026,manut.,993.12,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+MANU-00138,custos_manutencao.txt,138,CUR4949,07/07/2026,Manutencao,313.07,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+MANU-00254,custos_manutencao.txt,254,LUV3G68,02/09/2026,Manutenção,1504.22,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+JSON-00007,custos_pedagio_multas_impostos_outros.json,7,csf1847,2026-05-06,PEDAGIO,14.57,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+JSON-00080,custos_pedagio_multas_impostos_outros.json,80,ETS4190,2026-05-13,Pedágio,23.83,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+JSON-00512,custos_pedagio_multas_impostos_outros.json,512,GHR6Y08,2026-07-27,Pedagio,928.21,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+JSON-00716,custos_pedagio_multas_impostos_outros.json,716,ZRK-4657,2026-09-06,pedagio,946.09,,,registro_duplicado,idêntico a um registro anterior (mantida a 1ª ocorrência),descartado (quarentena),
+COMB-00554,custos_combustivel.csv,554,COU3J43,08/07/2026,Combustível,733.9,1188.7,590.5,valor_incoerente,volume do abastecimento acima da capacidade do tanque,descartado (quarentena),
+COMB-00591,custos_combustivel.csv,591,CUR-4949,13/07/2026,Combustível,277.31,412.7,384.7,valor_incoerente,volume do abastecimento acima da capacidade do tanque,descartado (quarentena),
+COMB-00696,custos_combustivel.csv,696,OLN5G11,26/07/2026,Combustível,573.46,953.6,537.0,valor_incoerente,volume do abastecimento acima da capacidade do tanque,descartado (quarentena),
+COMB-01125,custos_combustivel.csv,1125,MBO2388,20/09/2026,Combustível,347.24,558.5,461.5,valor_incoerente,volume do abastecimento acima da capacidade do tanque,descartado (quarentena),
+COMB-00147,custos_combustivel.csv,147,nje-9340,16/05/2026,Combustível,284.88,43.65,0.0,valor_incoerente,consumo (km/l) fora da faixa plausível do porte,descartado (quarentena),
+COMB-00222,custos_combustivel.csv,222,XBW8448,27/05/2026,Combustível,309.88,48.31,0.0,valor_incoerente,consumo (km/l) fora da faixa plausível do porte,descartado (quarentena),
+COMB-00711,custos_combustivel.csv,711,LRD-6013,28/07/2026,Combustível,2859.14,466.25,0.0,valor_incoerente,consumo (km/l) fora da faixa plausível do porte,descartado (quarentena),
+MANU-00239,custos_manutencao.txt,239,SMS-2451,24/08/2026,manut.,185000.0,,,valor_incoerente,valor do registro acima do máximo plausível da categoria,descartado (quarentena),
+MANU-00294,custos_manutencao.txt,294,kvo4c55,23/09/2026,Manutencao,98500.0,,,valor_incoerente,valor do registro acima do máximo plausível da categoria,descartado (quarentena),
+JSON-00137,custos_pedagio_multas_impostos_outros.json,137,idi-9657,2026-05-20,Pedágio,12000.0,,,valor_incoerente,valor do registro acima do máximo plausível da categoria,descartado (quarentena),
+JSON-00828,custos_pedagio_multas_impostos_outros.json,828,cou3j43,2026-09-26,MULTAS,29350.0,,,valor_incoerente,valor do registro acima do máximo plausível da categoria,descartado (quarentena),
+TELE-03699,telemetria_esp32.csv,3699,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-011
+TELE-05419,telemetria_esp32.csv,5419,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-016
+TELE-05491,telemetria_esp32.csv,5491,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-016
+TELE-06440,telemetria_esp32.csv,6440,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-018
+TELE-07896,telemetria_esp32.csv,7896,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-022
+TELE-08007,telemetria_esp32.csv,8007,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-023
+TELE-08603,telemetria_esp32.csv,8603,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-024
+TELE-08629,telemetria_esp32.csv,8629,,,,,,,campo_obrigatorio_vazio,leitura com campo vazio,descartado (quarentena),VEI-024
+TELE-01916,telemetria_esp32.csv,1916,,,,,,,veiculo_inexistente,veiculo_id não está no cadastro,descartado (quarentena),VEI-999
+TELE-03296,telemetria_esp32.csv,3296,,,,,,,veiculo_inexistente,veiculo_id não está no cadastro,descartado (quarentena),VEI-999
+TELE-06415,telemetria_esp32.csv,6415,,,,,,,veiculo_inexistente,veiculo_id não está no cadastro,descartado (quarentena),VEI-999
+TELE-08415,telemetria_esp32.csv,8415,,,,,,,veiculo_inexistente,veiculo_id não está no cadastro,descartado (quarentena),VEI-999
+TELE-09198,telemetria_esp32.csv,9198,,,,,,,veiculo_inexistente,veiculo_id não está no cadastro,descartado (quarentena),VEI-999
+TELE-10293,telemetria_esp32.csv,10293,,,,,,,veiculo_inexistente,veiculo_id não está no cadastro,descartado (quarentena),VEI-999
+TELE-00482,telemetria_esp32.csv,482,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-002
+TELE-01038,telemetria_esp32.csv,1038,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-003
+TELE-03467,telemetria_esp32.csv,3467,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-010
+TELE-03546,telemetria_esp32.csv,3546,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-010
+TELE-04061,telemetria_esp32.csv,4061,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-012
+TELE-05769,telemetria_esp32.csv,5769,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-016
+TELE-06553,telemetria_esp32.csv,6553,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-019
+TELE-06674,telemetria_esp32.csv,6674,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-019
+TELE-06681,telemetria_esp32.csv,6681,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-019
+TELE-06853,telemetria_esp32.csv,6853,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-020
+TELE-07027,telemetria_esp32.csv,7027,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-020
+TELE-07749,telemetria_esp32.csv,7749,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-022
+TELE-07808,telemetria_esp32.csv,7808,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-022
+TELE-09299,telemetria_esp32.csv,9299,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-026
+TELE-09526,telemetria_esp32.csv,9526,,,,,,,valor_incoerente,leitura fora da faixa física do sensor,descartado (quarentena),VEI-027
+TELE-00595,telemetria_esp32.csv,595,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-002
+TELE-01370,telemetria_esp32.csv,1370,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-004
+TELE-02045,telemetria_esp32.csv,2045,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-006
+TELE-02303,telemetria_esp32.csv,2303,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-007
+TELE-03703,telemetria_esp32.csv,3703,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-011
+TELE-03943,telemetria_esp32.csv,3943,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-011
+TELE-04503,telemetria_esp32.csv,4503,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-013
+TELE-05202,telemetria_esp32.csv,5202,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-015
+TELE-05499,telemetria_esp32.csv,5499,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-016
+TELE-06225,telemetria_esp32.csv,6225,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-018
+TELE-07716,telemetria_esp32.csv,7716,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-022
+TELE-07866,telemetria_esp32.csv,7866,,,,,,,registro_duplicado,leitura idêntica a uma anterior,descartado (quarentena),VEI-022

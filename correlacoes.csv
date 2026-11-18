@@ -1,0 +1,8 @@
+,gap_custo_km_pct,gap_consumo_pct,gap_manutencao_pct,gap_pedagio_pct,rpm_rel_grupo_pct,temp_rel_grupo_c,pct_alertas_operacao
+gap_custo_km_pct,1.0,0.86,0.784,0.241,0.396,0.498,0.509
+gap_consumo_pct,0.86,1.0,0.488,0.057,0.63,0.239,0.647
+gap_manutencao_pct,0.784,0.488,1.0,-0.007,0.065,0.75,0.431
+gap_pedagio_pct,0.241,0.057,-0.007,1.0,-0.15,-0.063,-0.078
+rpm_rel_grupo_pct,0.396,0.63,0.065,-0.15,1.0,-0.067,0.487
+temp_rel_grupo_c,0.498,0.239,0.75,-0.063,-0.067,1.0,0.387
+pct_alertas_operacao,0.509,0.647,0.431,-0.078,0.487,0.387,1.0
