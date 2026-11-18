@@ -1,6 +1,0 @@
-arquivo,pasta,formato,origem,registros_lidos,tamanho_bytes,sha256
-frota_cadastro.csv,data/raw,csv,cadastro da frota (simulado),30,1999,16d7c856948dd3d9142c948076026e08ef13a53997ee9174ef4938eeead0f285
-custos_combustivel.csv,data/raw,csv,abastecimentos (simulado),1470,61262,ca52c1ad1016e4ada46d912dae722f509b9b37d89003c95e7466fc4419376a4d
-custos_manutencao.txt,data/raw,txt,oficina parceira (simulado),373,20798,f01823bb7bd24eac4f84a83928a35bdff131fc28135ed66456bbde48edc627e9
-custos_pedagio_multas_impostos_outros.json,data/raw,json,sistema_tag_pedagio_e_financeiro_simulado (simulado),1025,148217,f4d191d81bafd8f154c415303fe0e4deb3ff9f03af62db1303b1f9254d83749d
-telemetria_esp32.csv,data/raw,csv,telemetria ESP32/Wokwi (simulada),10812,558486,06db8256107f5dd756b89d53356c700e67026103446983c531d27304e8bc70e0
