@@ -9,14 +9,14 @@
 
 | Integrante | RM | Perfil (LinkedIn ou GitHub) | Responsabilidade nesta Sprint |
 |---|---|---|---|
-| Fernanda Letícia da Silva | 576269 | [GitHub](https://github.com/fehele1422) · [LinkedIn](https://linkedin.com/in/fernanda-leticia-silva) | `COMPLETAR` |
-| João Victor Veneno | 574509 | — | `COMPLETAR` |
-| Deniel Reinaldo Barbosa | 574459 | — | `COMPLETAR` |
-| Bernardo Akin Chiusoli Mendes | 576239 | — | `COMPLETAR` |
+| Fernanda Letícia da Silva | 576269 | [GitHub](https://github.com/fehele1422) · [LinkedIn](https://linkedin.com/in/fernanda-leticia-silva) | Desenvolvimento do projeto: ESP32/Wokwi, ingestão e qualidade, integração, benchmark e gap, diagnóstico por regras, modelo, README, GitHub, Trello e vídeo |
+| João Victor Veneno | 574509 | — | Integrante do grupo |
+| Deniel Reinaldo Barbosa | 574459 | — | Integrante do grupo |
+| Bernardo Akin Chiusoli Mendes | 576239 | — | Integrante do grupo |
 
 ## 👩‍🏫 Professores
 
-**Tutor(a):** [`NOME DO TUTOR`](`LINK DO LINKEDIN`)
+**Tutor(a):** [Tutoria FIAP](https://github.com/fiap-tutoria)
 
 **Coordenador:** [André Godoi Chiovato](https://www.linkedin.com/in/andregodoichiovato/)
 
@@ -67,7 +67,7 @@ são simulados/fictícios.**
 **Sprint 1 — Entendimento e planejamento.** O grupo compreendeu o problema do gestor de frota (custos de combustível,
 manutenção, pedágio, multas e impostos espalhados em fontes diferentes), selecionou as User Stories, organizou os dados
 necessários e planejou a arquitetura da Calculadora de Redução de Custos de Frota.
-`COMPLETAR: citar aqui as User Stories e os artefatos da Sprint 1 do grupo (ex.: links/arquivos).`
+Detalhes das User Stories e dos artefatos: ver a entrega da Sprint 1 do grupo.
 
 **Sprint 2 — Inteligência e Diagnóstico (esta entrega).** O planejamento virou um fluxo funcional e reproduzível:
 
