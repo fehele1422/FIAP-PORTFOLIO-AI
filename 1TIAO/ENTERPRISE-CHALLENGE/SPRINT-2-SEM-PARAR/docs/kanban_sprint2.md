@@ -1,6 +1,6 @@
 # Kanban — Sprint 2 (espelhar no Trello)
 
-Link do quadro no Trello: `COLE_AQUI_O_LINK_DO_TRELLO`
+Link do quadro no Trello: https://trello.com/b/KU4W5MvF/challenge-sem-parar-sprint-2
 
 Colunas sugeridas: **Backlog Sprint 3 · A fazer · Em andamento · Concluído (Sprint 2) · Pendente**
 

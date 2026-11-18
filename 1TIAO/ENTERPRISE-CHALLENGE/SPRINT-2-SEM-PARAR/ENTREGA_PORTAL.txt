@@ -1,10 +1,19 @@
 CHALLENGE SEM PARAR - SPRINT 2 (Inteligencia e Diagnostico)
 
-Grupo: COMPLETAR_NOME_DO_GRUPO
-Turma: COMPLETAR
+Integrantes:
+- Fernanda Leticia da Silva - RM 576269
+- Joao Victor Veneno - RM 574509
+- Deniel Reinaldo Barbosa - RM 574459
+- Bernardo Akin Chiusoli Mendes - RM 576239
 
-Repositorio GitHub (privado, compartilhado com fiap-tutoria):
-COLE_AQUI_O_LINK_DO_REPOSITORIO
+Repositorio GitHub (privado, compartilhado com fiap-tutoria) - pasta da atividade:
+https://github.com/fehele1422/FIAP-PORTFOLIO-AI/tree/master/1TIAO/ENTERPRISE-CHALLENGE/SPRINT-2-SEM-PARAR
 
 Video demonstrativo (YouTube, nao listado, ate 5 min):
-COLE_AQUI_O_LINK_DO_VIDEO
+https://youtu.be/hGpIvB_IukI
+
+Kanban (Trello):
+https://trello.com/b/KU4W5MvF/challenge-sem-parar-sprint-2
+
+Projeto no Wokwi (ESP32):
+https://wokwi.com/projects/481057872499118081

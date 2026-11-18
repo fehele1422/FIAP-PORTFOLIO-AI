@@ -1,24 +1,44 @@
+# FIAP - Faculdade de Informática e Administração Paulista
+
 # Challenge Sem Parar — Sprint 2: Inteligência e Diagnóstico
 ### Calculadora de Redução de Custos de Frota
 
-> Segunda etapa do desafio em parceria FIAP × Sem Parar Empresas. Nesta Sprint, os dados de frota deixam de ser arquivos
-> isolados e viram uma base integrada, com benchmark, gap de eficiência e um primeiro diagnóstico (regras + modelo
-> supervisionado introdutório). **Todos os dados são simulados/fictícios.**
+**Grupo:** Fernanda Letícia da Silva, João Victor Veneno, Deniel Reinaldo Barbosa e Bernardo Akin Chiusoli Mendes
 
-| | |
+## 👨‍🎓 Integrantes
+
+| Integrante | RM | Perfil (LinkedIn ou GitHub) | Responsabilidade nesta Sprint |
+|---|---|---|---|
+| Fernanda Letícia da Silva | 576269 | [GitHub](https://github.com/fehele1422) · [LinkedIn](https://linkedin.com/in/fernanda-leticia-silva) | `COMPLETAR` |
+| João Victor Veneno | 574509 | — | `COMPLETAR` |
+| Deniel Reinaldo Barbosa | 574459 | — | `COMPLETAR` |
+| Bernardo Akin Chiusoli Mendes | 576239 | — | `COMPLETAR` |
+
+## 👩‍🏫 Professores
+
+**Tutor(a):** [`NOME DO TUTOR`](`LINK DO LINKEDIN`)
+
+**Coordenador:** [André Godoi Chiovato](https://www.linkedin.com/in/andregodoichiovato/)
+
+## 📜 Descrição
+
+Segunda etapa do desafio em parceria FIAP × Sem Parar Empresas. Nesta Sprint, os dados de frota deixam de ser arquivos
+isolados e viram uma base integrada, com benchmark, gap de eficiência e um primeiro diagnóstico (regras de negócio +
+modelo supervisionado introdutório), além de uma simulação de telemetria em ESP32 (Wokwi) com alertas. **Todos os dados
+são simulados/fictícios.**
+
+## 🔗 Links do Projeto
+
+| Item | Link |
 |---|---|
-| 🎥 **Vídeo demonstrativo (YouTube, não listado)** | `COLE_AQUI_O_LINK_DO_VIDEO` |
-| 🔌 **Projeto no Wokwi (ESP32)** | `https://wokwi.com/projects/481057872499118081` |
-| 📋 **Kanban (Trello)** | `COLE_AQUI_O_LINK_DO_TRELLO` |
+| 🎥 Vídeo demonstrativo (YouTube, não listado) | https://youtu.be/hGpIvB_IukI |
+| 🔌 Projeto no Wokwi (ESP32) | https://wokwi.com/projects/481057872499118081 |
+| 📋 Kanban (Trello) | https://trello.com/b/KU4W5MvF/challenge-sem-parar-sprint-2 |
 
-## Equipe e responsabilidades
+## 📢 Observações Gerais
 
-| Integrante | RM | Responsabilidade nesta Sprint |
-|---|---|---|
-| Fernanda Letícia da Silva | 576269 | `COMPLETAR` |
-| `NOME DO INTEGRANTE 2` | `RM` | `COMPLETAR` |
-| `NOME DO INTEGRANTE 3` | `RM` | `COMPLETAR` |
-| `NOME DO INTEGRANTE 4` | `RM` | `COMPLETAR` |
+- **Participação na competição (festival FIAP NEXT):** [ ] Sim, aceitamos participar / **[x] Não vamos participar**
+- Todos os dados são simulados; os resultados mostram o funcionamento do fluxo, não resultados reais de uma frota.
 
 ---
 
@@ -26,7 +46,7 @@
 1. [Evolução do projeto (Sprint 1 → Sprint 2)](#1-evolução-do-projeto-sprint-1--sprint-2)
 2. [Arquitetura e fluxo de processamento](#2-arquitetura-e-fluxo-de-processamento)
 3. [Estrutura do repositório](#3-estrutura-do-repositório)
-4. [Como executar](#4-como-executar)
+4. [Como executar o código](#4-como-executar-o-código)
 5. [Dados: fontes e rastreabilidade](#5-dados-fontes-e-rastreabilidade)
 6. [Telemetria e detecção de anomalias (ESP32)](#6-telemetria-e-detecção-de-anomalias-esp32)
 7. [Ingestão e normalização](#7-ingestão-e-normalização)
@@ -113,7 +133,7 @@ indicadores e benchmark → gap de eficiência → diagnóstico por regras e cla
 
 ---
 
-## 4. Como executar
+## 4. Como executar o código
 
 Requisitos: **Python 3.10+** e as bibliotecas de `requirements.txt` (pandas, numpy, scikit-learn, matplotlib).
 Testado com Python 3.13, pandas 3.0, numpy 2.5, scikit-learn 1.9 e matplotlib 3.11.
@@ -546,3 +566,18 @@ estatística** de bom desempenho.
 
 Kanban atualizado (entregue / pendente / responsáveis da Sprint 3): [`docs/kanban_sprint2.md`](docs/kanban_sprint2.md)
 — espelhar no Trello e colocar o link no topo deste README.
+
+---
+
+## 🧠 Decisões Técnicas
+
+- **Python + pandas** para ingestão, normalização e integração: reprodutível, simples de auditar e adequado ao volume do desafio.
+- **Benchmark pela mediana do grupo** (porte + perfil de uso): resistente a outliers, ao contrário da média.
+- **Diagnóstico por regras com limites justificados** (gap de custo/km ≥10% atenção, ≥20% ineficiente): explicável para o gestor.
+- **Árvore de decisão (profundidade 3)** como modelo introdutório: interpretável e comparável com as regras; MLP opcional.
+- **Divisão treino/teste por veículo**, para que um mesmo veículo não apareça nos dois conjuntos e infle a métrica.
+- **ESP32 no Wokwi**: 4 potenciômetros simulam os sensores, LED e buzzer sinalizam alertas, e a saída CSV no Monitor Serial segue o mesmo formato da telemetria simulada em Python.
+
+## 📋 Licença
+
+[TEMPLATE - FIAP PORTFÓLIO AI](https://github.com/fiap-tutoria/FIAP-PORTFOLIO-AI) por [FIAP](https://fiap.com.br/) é licenciado em [Attribution 4.0 International](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1).
