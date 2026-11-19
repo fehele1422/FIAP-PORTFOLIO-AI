@@ -62,7 +62,7 @@ Fernanda Letícia da Silva, João Victor Veneno, Deniel Reinaldo Barbosa e Berna
 
 ### 🔗 Links do Projeto
 
-* **[Vídeo demonstrativo no YouTube (não listado)](http://url-aqui)** – demonstração da solução em até 5 minutos.
+* **[Vídeo demonstrativo no YouTube (não listado)](https://youtu.be/I_N1ipPhiDk)** – demonstração da solução em até 5 minutos.
 
 ### 🧠 Decisões Técnicas
 
