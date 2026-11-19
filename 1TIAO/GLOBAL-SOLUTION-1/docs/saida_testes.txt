@@ -1,0 +1,12 @@
+test_banco_importa_e_consulta (test_aquaalerta.TestAquaAlerta.test_banco_importa_e_consulta) ... ok
+test_base_tem_tamanho_esperado (test_aquaalerta.TestAquaAlerta.test_base_tem_tamanho_esperado) ... ok
+test_classificar_faixa (test_aquaalerta.TestAquaAlerta.test_classificar_faixa) ... ok
+test_geracao_reprodutivel (test_aquaalerta.TestAquaAlerta.test_geracao_reprodutivel) ... ok
+test_limpeza_remove_invalidos (test_aquaalerta.TestAquaAlerta.test_limpeza_remove_invalidos) ... ok
+test_modelo_supera_minimo (test_aquaalerta.TestAquaAlerta.test_modelo_supera_minimo) ... ok
+test_vazamento_aumenta_madrugada (test_aquaalerta.TestAquaAlerta.test_vazamento_aumenta_madrugada) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.090s
+
+OK

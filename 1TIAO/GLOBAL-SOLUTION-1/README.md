@@ -10,69 +10,84 @@
 
 <br>
 
-# Nome do projeto/atividade
+# AquaAlerta – detecção de vazamentos e desperdício de água em residências
 
-## Nome do grupo
+## Grupo
+Fernanda Letícia da Silva, João Victor Veneno, Deniel Reinaldo Barbosa e Bernardo Akin Chiusoli Mendes
 
 ## 👨‍🎓 Integrantes: 
-- <a href="Link do perfil no LinkedIn ou GitHub">Nome do integrante 1</a>
-- <a href="Link do perfil no LinkedIn ou GitHub">Nome do integrante 2</a>
-- <a href="Link do perfil no LinkedIn ou GitHub">Nome do integrante 3</a> 
-- <a href="Link do perfil no LinkedIn ou GitHub">Nome do integrante 4</a> 
-- <a href="Link do perfil no LinkedIn ou GitHub">Nome do integrante 5</a>
+- <a href="https://www.linkedin.com/in/fernanda-leticia-silva">Fernanda Letícia da Silva – RM 576269</a>
+- João Victor Veneno – RM 574509
+- Deniel Reinaldo Barbosa – RM 574459
+- Bernardo Akin Chiusoli Mendes – RM 576239
 
 ## 👩‍🏫 Professores:
 
 ### Tutor(a)
-- <a href="Link do perfil no LinkedIn">Nome do Tutor</a>
+- <a href="https://github.com/fiap-tutoria">Tutoria FIAP</a>
   
 ### Coordenador(a)
 - <a href="https://www.linkedin.com/in/andregodoichiovato/">André Godoi Chiovato</a>
 
 ## 📜 Descrição
 
-*Descreva aqui seu projeto em detalhes de forma estruturada e organizada*
+**Problema.** Vazamentos ocultos (descarga com defeito, cano trincado, boia de caixa d'água) costumam passar despercebidos até a conta chegar. Famílias de baixa renda são as mais afetadas: pagam pela água perdida e muitas vezes não sabem ler o hidrômetro. Segundo o SNIS (2016), o brasileiro consome em média ~154 L/hab/dia (Sudeste ~180), contra 110 L/hab/dia recomendados pela ONU.
+
+**Público beneficiado.** Moradores de residências e condomínios populares, associações de bairro e a companhia de saneamento, que pode priorizar visitas técnicas.
+
+**Solução.** O AquaAlerta lê registros diários de hidrômetros, trata os dados, calcula indicadores (consumo per capita, % de consumo na madrugada, desvio em relação ao padrão da própria casa) e usa uma **Árvore de Decisão** para sinalizar dias com padrão de vazamento. A ideia central: entre 0h e 5h quase ninguém usa água; consumo constante nesse horário é forte indício de vazamento. Os dados e alertas ficam em um **banco SQLite**, consultável por SQL, e o morador pode consultar sua casa em um menu simples.
+
+**Disciplinas integradas.** Python (funções, decisão, repetição, leitura de CSV), estatística (média, desvio, quartis, z-score), Pandas/Matplotlib, Machine Learning (classificação com scikit-learn, comparação com regra simples) e banco de dados (SQLite).
+
+**ODS.** ODS 6 (Água potável e saneamento, meta 6.4 – eficiência no uso da água), ODS 11 (Cidades sustentáveis) e ODS 12 (Consumo responsável).
+
+**Resultados (base simulada, 12 casas de teste nunca vistas pelo modelo):** recall 0,97 e F1 0,92 da árvore, contra recall 0,72 e F1 0,84 da regra fixa. Saída completa em `docs/saida_execucao.txt`.
+
+> ⚠️ **Os dados são SIMULADOS** (gerados por `src/gerar_dados.py`, semente fixa), calibrados com referências públicas do SNIS e da ONU. Os resultados demonstram o funcionamento da POC, não o desempenho em campo.
 
 ## 📁 Estrutura de pastas 
 
-*‼️ OBSERVAÇÃO DO TUTOR -- favor remover antes de subir o trabalho -- não há a obrigação de usar todas as pasta propostas, use apenas o que fizer SENTIDO para a entrega. Também está permitido criar mais pastas conforme necessidade visando a melhor organização do projeto. ‼️*
-
-Abaixo encontra-se a descrição da organização da raiz do projeto e a finalidade de cada diretório e arquivo:
-
-* **`data/`** Armazena todas as bases de dados utilizadas no projeto, incluindo arquivos estruturados (como CSV, Excel, JSON), bases de dados sintéticas e outros formatos brutos ou processados.
-
-* **`docs/`** Centraliza a documentação técnica e de negócio do projeto.
-
-* **`notebooks/`** Destinado a cadernos interativos (como *Jupyter Notebooks* ou *Google Colab*) utilizados para análise exploratória de dados, experimentação de algoritmos, prototipagem de modelos, etc.
-
-* **`src/`** Contém todo o código-fonte desenvolvido para o projeto. Dependendo do âmbito da atividade, pode incluir arquivos como: scripts (Python, R, JS), ficheiros web (HTML), firmware para hardware (ESP32/Arduino), além de APIs, microsserviços e ficheiros de modelos e inferências.
-
-* **`README.md`** Este ficheiro. Funciona como o guia principal de introdução, configuração e contextualização do projeto.
+* **`data/`** `consumo_agua_simulado.csv` (3.600 leituras: 40 casas × 90 dias) e `aquaalerta.db` (banco SQLite gerado pelo programa).
+* **`docs/`** Gráficos gerados, saída da execução e dos testes, e o PDF de entrega.
+* **`src/`**
+  * `gerar_dados.py` – gera a base simulada com vazamentos injetados;
+  * `analise.py` – limpeza, variáveis, estatística, faixas de consumo e gráficos;
+  * `modelo.py` – treino/teste por residência, Árvore de Decisão e métricas;
+  * `banco.py` – criação do banco SQLite, importação e consultas SQL;
+  * `main.py` – pipeline completo e menu de consulta por residência;
+  * `test_aquaalerta.py` – 7 testes automatizados (unittest).
+* **`README.md`** Este arquivo.
 
 ## 📎 Links e Observações
 
 ### 🔗 Links do Projeto
 
-*Substitua ou duplique a estrutura abaixo para cada link relevante do projeto:*
-
-* **[Nome do Link (ex: Vídeo de Entrega no YouTube)]**(http://url-aqui) - Breve descrição.
+* **[Vídeo demonstrativo no YouTube (não listado)](http://url-aqui)** – demonstração da solução em até 5 minutos.
 
 ### 🧠 Decisões Técnicas
 
-*Utilize este espaço para registar as principais escolhas tecnológicas do projeto e as suas justificações (ex: escolha de frameworks, banco de dados, arquitetura, etc.):*
-
-> Escreva aqui as observações e justificações técnicas do projeto...
+> **Árvore de Decisão (profundidade 3):** modelo interpretável — dá para explicar ao morador *por que* houve alerta — e suficiente para poucas variáveis.
+> **Divisão treino/teste por residência:** o modelo é avaliado em casas que nunca viu, evitando métricas otimistas.
+> **Regra simples como linha de base:** mostra o ganho real do ML (recall de 0,72 → 0,97).
+> **SQLite:** banco sem servidor, embutido no Python, adequado a uma POC.
+> **Sensores/ESP32:** não usados nesta POC; a evolução natural é um sensor de vazão (ex.: YF-S201) com ESP32 enviando as leituras ao mesmo banco.
 
 ### 📢 Observações Gerais
 
-*Indique obrigatoriamente no campo abaixo a decisão da equipe quanto à participação na competição:*
-
-* **Participação na Competição:** [ ] Sim, aceitamos participar / [ ] Não vamos participar.
-* *Outras observações gerais (opcional):* Escreva aqui...
+* **Participação na Competição:** [ ] Sim, aceitamos participar / [x] Não vamos participar.
+* Limitações: base simulada; leitura diária com faixa da madrugada separada exige hidrômetro inteligente ou sensor; o modelo gera alguns falsos positivos em dias de uso noturno legítimo.
 
 ## 🔧 Como executar o código
 
-*Acrescentar as informações necessárias sobre pré-requisitos (IDEs, serviços, bibliotecas etc.) e instalação básica do projeto, descrevendo eventuais versões utilizadas. Colocar um passo a passo de como o leitor pode baixar o seu código e executá-lo a partir de sua máquina ou seu repositório.*
+Pré-requisitos: Python 3.10+.
+
+```bash
+pip install -r requirements.txt
+python src/gerar_dados.py          # gera data/consumo_agua_simulado.csv
+python src/main.py                 # pipeline: estatística, modelo, banco e gráficos
+python src/main.py --consultar     # menu de consulta por residência
+python -m unittest discover src -v # testes
+```
 
 ---
 

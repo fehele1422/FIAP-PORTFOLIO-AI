@@ -1,0 +1,44 @@
+============================================================
+AquaAlerta - Monitoramento de consumo de água (POC)
+Base SIMULADA - ver docs/ para origem e limitações
+============================================================
+
+[1] Dados carregados: 3600 leituras de 40 residências (0 removidas na limpeza)
+
+[2] Resumo estatístico:
+       consumo_litros  litros_hab_dia  consumo_madrugada_litros
+count          3600.0          3600.0                    3600.0
+mean            563.8           178.6                      10.6
+std             339.6            65.6                      21.4
+min              70.1            60.0                       0.0
+25%             274.4           139.6                       1.9
+50%             493.0           167.9                       3.5
+75%             818.4           200.0                       5.4
+max            1998.2           573.2                     157.5
+
+[3] Residências por faixa de consumo per capita:
+    Moderado (110-180)      23 residências
+    Alto (>180)             16 residências
+    Adequado (<=110)         1 residências
+
+[4] Treino: 28 casas | Teste: 12 casas
+    Métrica     Regra simples   Árvore de decisão
+    acuracia            0.934               0.963
+    precisao            0.989               0.883
+    recall              0.723               0.968
+    f1                  0.835               0.923
+
+[5] Banco SQLite: 3600 leituras importadas, 455 alertas gravados
+    Consumo por bairro (L/hab/dia):
+      Vila Esperança     14 casas   184.8
+      Parque Novo         8 casas   183.7
+      Centro             10 casas   177.9
+      Jardim das Flores   8 casas   142.7
+    Residências com alerta (top 5):
+      Casa 30: 60 dias em alerta, desde 2026-08-16
+      Casa  3: 46 dias em alerta, desde 2026-08-18
+      Casa 24: 46 dias em alerta, desde 2026-09-07
+      Casa 32: 46 dias em alerta, desde 2026-08-04
+      Casa 19: 40 dias em alerta, desde 2026-09-17
+
+[6] Gráficos salvos em docs/ (casa de exemplo: 2)
